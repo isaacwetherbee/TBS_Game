@@ -1,0 +1,5 @@
+Question: What is the Birthday of the MC?
+Correct: Nov 10 1775
+Wrong: Jul 4 1776
+Wrong: Jun 18 1790
+Wrong: Nov 14 1765

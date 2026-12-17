@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TBS_Game/TBS_Game.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
