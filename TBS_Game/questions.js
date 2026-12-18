@@ -278,7 +278,194 @@ Correct: Proper documentation and a clear handoff
 Wrong: Discontinuation of patient monitoring
 Wrong: Removal of all medical equipment
 Wrong: Completion of responder recertification
-`
+`,
+    //==================================
+    //ARMED FORCES OFFICER CHAPTER ONE
+    //==================================
+
+
+    "ARMED FORCES OFFICER (CHAP. 1)":`
+
+Question: Which article of the Constitution requires officers to swear an oath of support for the Constitution?
+Correct: Article VI
+Wrong: Article I
+Wrong: Article II
+Wrong: Article III
+
+Question: Under which constitutional authority does the President grant military commissions?
+Correct: Article II, Section 2
+Wrong: Article I, Section 8
+Wrong: Article III, Section 1
+Wrong: Article IV, Section 2
+
+Question: What three things does a military commission represent?
+Correct: Appointment, executive authority, and obedience
+Wrong: Appointment, legislative authority, and independence
+Wrong: Promotion, citizenship, and immunity
+Wrong: Command, judicial authority, and privilege
+
+Question: What are the four virtues identified in an officer's commission?
+Correct: Patriotism, valor, fidelity, and abilities
+Wrong: Honor, courage, commitment, and loyalty
+Wrong: Integrity, justice, knowledge, and endurance
+Wrong: Patriotism, discipline, initiative, and courage
+
+Question: What special privilege is expressly reposed in commissioned officers?
+Correct: Special trust and confidence
+Wrong: Unrestricted command authority
+Wrong: Exemption from military law
+Wrong: Complete professional independence
+
+Question: Does professional discretion exempt an officer from the obligation to follow the law?
+Correct: No, officers must act within the law
+Wrong: Yes, during wartime
+Wrong: Yes, when exercising command authority
+Wrong: Yes, when acting independently
+
+Question: What is the foundation of the relationship between the Armed Forces and the American people?
+Correct: Trust
+Wrong: Political influence
+Wrong: Military superiority
+Wrong: Financial independence
+
+Question: What four qualities do the American people expect from their Armed Forces?
+Correct: Reliable, effective, honorable, and efficient performance
+Wrong: Independent, aggressive, secretive, and powerful performance
+Wrong: Rapid, inexpensive, autonomous, and competitive performance
+Wrong: Loyal, political, influential, and unrestricted performance
+
+Question: What happens to Servicemember morale when public trust in the Armed Forces declines?
+Correct: Morale suffers and discipline becomes problematic
+Wrong: Morale automatically improves
+Wrong: Discipline becomes stronger
+Wrong: Public trust has no effect on morale
+
+Question: Who wrote the first edition of The Armed Forces Officer in 1950?
+Correct: S.L.A. Marshall
+Wrong: John Hackett
+Wrong: William T. Sherman
+Wrong: Herman Wouk
+
+Question: Which commissioning virtue did S.L.A. Marshall consider foremost?
+Correct: Fidelity
+Wrong: Patriotism
+Wrong: Valor
+Wrong: Abilities
+
+Question: Why did Marshall place particular importance on fidelity?
+Correct: It is a matter of individual choice and will
+Wrong: It is determined by physical strength
+Wrong: It is granted automatically upon promotion
+Wrong: It can only be demonstrated in combat
+
+Question: How does Chapter One define patriotism?
+Correct: Zealous devotion to one's country
+Wrong: Unquestioning loyalty to an individual leader
+Wrong: The willingness to face physical danger
+Wrong: The ability to exercise command
+
+Question: How does Chapter One define valor?
+Correct: The quality that enables one to face danger with boldness or firmness
+Wrong: Unswerving allegiance to an organization
+Wrong: The ability to perform technical duties
+Wrong: Devotion to one's country
+
+Question: How can an officer enhance their abilities?
+Correct: Through training, practice, and application
+Wrong: Through promotion alone
+Wrong: Through increased privileges
+Wrong: Through years of service alone
+
+Question: What ability does Chapter One suggest may be the most important?
+Correct: Intellectual growth
+Wrong: Physical strength
+Wrong: Public speaking
+Wrong: Administrative efficiency
+
+Question: At its most basic level, what does fidelity represent?
+Correct: Acceptance of the primacy of duty in all things
+Wrong: Acceptance of personal interests above duty
+Wrong: Loyalty only to immediate superiors
+Wrong: Obedience without legal limitations
+
+Question: What is fidelity to the men and women entrusted to an officer's care the basis of?
+Correct: Esprit and collective performance
+Wrong: Personal advancement
+Wrong: Political independence
+Wrong: Individual recognition
+
+Question: What must an officer execute before accepting a military commission?
+Correct: The constitutional oath
+Wrong: A declaration of command authority
+Wrong: An enlisted service contract
+Wrong: A statement of political affiliation
+
+Question: How is the commissioning oath undertaken?
+Correct: Freely, publicly, and without mental reservation
+Wrong: Privately and conditionally
+Wrong: Secretly and under compulsion
+Wrong: Temporarily and with personal reservations
+
+Question: Against whom does an officer swear to support and defend the Constitution?
+Correct: All enemies, foreign and domestic
+Wrong: Foreign enemies only
+Wrong: Domestic enemies only
+Wrong: Enemies formally declared by Congress only
+
+Question: In which title of the United States Code is the officer's oath found?
+Correct: Title 5
+Wrong: Title 10
+Wrong: Title 18
+Wrong: Title 32
+
+Question: In which title of the United States Code is the enlisted oath found?
+Correct: Title 10
+Wrong: Title 5
+Wrong: Title 18
+Wrong: Title 50
+
+Question: During which period did the form of the officer's oath change most notably?
+Correct: The Civil War and its aftermath
+Wrong: The Korean War
+Wrong: World War I
+Wrong: The Vietnam War
+
+Question: How did Sir John Hackett describe the commitment implicit in the military oath?
+Correct: The ordered application of force under an unlimited liability
+Wrong: The unrestricted application of force under personal authority
+Wrong: The exercise of authority without personal risk
+Wrong: The protection of individual interests through military service
+
+Question: Which UCMJ article addresses contempt for officials?
+Correct: Article 88
+Wrong: Article 90
+Wrong: Article 91
+Wrong: Article 133
+
+Question: Which UCMJ article addresses conduct unbecoming an officer and a gentleman?
+Correct: Article 133
+Wrong: Article 88
+Wrong: Article 90
+Wrong: Article 91
+
+Question: Which paragraph of the Marine Corps Manual addresses leadership and special trust and confidence?
+Correct: Paragraph 1100
+Wrong: Paragraph 1000
+Wrong: Paragraph 1200
+Wrong: Paragraph 1300
+
+Question: According to the Marine Corps Manual, dedication to special trust and confidence transcends what?
+Correct: The bonds of personal friendship
+Wrong: The laws of the United States
+Wrong: The authority of superior officers
+Wrong: The obligations of military service
+
+Question: What is the foundation of the military ethic?
+Correct: Disciplined service under conditions of unlimited liability
+Wrong: Service without personal risk
+Wrong: Unrestricted exercise of military authority
+Wrong: Technical proficiency without moral responsibility
+    `
 
 };
 
